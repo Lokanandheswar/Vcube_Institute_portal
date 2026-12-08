@@ -1,0 +1,1145 @@
+/* Main Stylesheet */
+
+/* Colors */
+:root {
+    --primary-color: #123456;
+    --primary-dark: #17284B;
+    --accent-color: #fff200;
+    --accent-light: #FCE8D7;
+    --background-color: #F7F8FC;
+    --surface-color: #FFFFFF;
+    --text-color: #273449;
+    --muted-color: #64748B;
+    --border-color: #E2E8F0;
+    --footer-text: #D8E0EC;
+    --white: #FFFFFF;
+    --shadow-light: 0 3px 10px rgba(23, 40, 75, 0.08);
+    --shadow-medium: 0 8px 20px rgba(23, 40, 75, 0.14);
+}
+
+/* GLOBAL RESET AND BASE STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text-color);
+    background-color: var(--surface-color);
+}
+
+/* HEADER AND NAVIGATION */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary-color);
+    padding: 20px 50px;
+}
+
+.logo h2 {
+    display: flex;
+    color: var(--white);
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 17px;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+/* HERO SECTION */
+.hero {
+    height: 550px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.6)
+    ), url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: var(--white);
+    transform: translateY(-3px);
+}
+
+/* HIGHLIGHTS SECTION */
+.highlights {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding: 50px;
+    background-color: var(--background-color);
+}
+
+.highlight-card {
+    background-color: var(--white);
+    padding: 30px;
+    text-align: center;
+    flex: 1;
+    border-radius: 10px;
+    box-shadow: var(--shadow-light);
+    transition: 0.3s;
+}
+
+.highlight-card h2 {
+    color: var(--primary-color);
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.highlight-card p {
+    color: var(--muted-color);
+    font-size: 16px;
+}
+
+.highlight-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-medium);
+}
+
+/* ABOUT SECTION */
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 50px;
+    background-color: var(--white);
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    font-size: 32px;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--muted-color);
+    margin-bottom: 20px;
+}
+
+.about-content h3 {
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+.about-content ul {
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.about-content ul li {
+    margin-bottom: 20px;
+    color: var(--muted-color);
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.about-btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+/* COURSES SECTION */
+.courses {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.courses h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.courses > p {
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.course-card {
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-light);
+}
+
+.course-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.course-card h3 {
+    margin: 15px 0 10px;
+}
+
+.course-card p {
+    margin-bottom: 15px;
+}
+
+.course-card a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* FOOTER SECTION */
+.footer {
+    background-color: var(--primary-dark);
+    color: var(--white);
+    margin: 30px 17px;
+    padding: 30px 20px 20px;
+    border-radius: 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.footer-box h2,
+.footer-box h3 {
+    margin-bottom: 15px;
+    color: var(--white);
+}
+
+.footer-box p {
+    color: var(--footer-text);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 10px;
+}
+
+.footer-box a {
+    color: var(--footer-text);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-box a:hover {
+    color: var(--white);
+}
+
+.footer-bottom {
+    border-top: 1px solid #405477;
+    margin-top: 25px;
+    padding-top: 15px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: var(--footer-text);
+    font-size: 14px;
+}
+
+/* REGISTRATION HEADING */
+.registration-heading {
+    background-color: var(--background-color);
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.registration-heading h1 {
+    color: var(--primary-color);
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.registration-heading p {
+    color: var(--muted-color);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* REGISTRATION FORM CONTAINER */
+.registration-form {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: var(--background-color);
+}
+
+.registration-form form {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* FORM SECTIONS */
+.form-section {
+    margin-bottom: 25px;
+}
+
+.form-section h2 {
+    color: var(--primary-color);
+    font-size: 24px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent-color);
+}
+
+/* PERSONAL INFORMATION */
+.form-section:first-child {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.form-section:first-child h2 {
+    grid-column: 1 / -1;
+}
+
+.form-section:first-child .form-group:nth-of-type(4) {
+    grid-column: 1 / -1;
+}
+
+/* FORM GROUPS AND LABELS */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group > label {
+    display: block;
+    color: #333;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* INPUT FIELDS AND DROPDOWN */
+.form-group input:not([type="radio"]):not([type="checkbox"]),
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background-color: var(--white);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+/* GENDER RADIO BUTTONS */
+.gender-options {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.gender-options label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.gender-options input {
+    width: auto;
+    accent-color: var(--primary-color);
+}
+
+/* SKILLS CHECKBOXES */
+.skills-options {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skills-options label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.skills-options input {
+    width: auto;
+    accent-color: var(--primary-color);
+}
+
+/* ADDRESS TEXTAREA */
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* REGISTER AND RESET BUTTONS */
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.form-buttons button {
+    flex: 1;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-buttons button:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+/* TABLET RESPONSIVE DESIGN */
+@media screen and (max-width: 992px) {
+
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .registration-form {
+        margin: 25px 20px;
+    }
+
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    /* Footer */
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footer {
+        margin: 20px 10px;
+        padding: 25px 15px;
+    }
+
+    /* Registration Form */
+    .registration-form {
+        margin: 20px 10px;
+        padding: 12px;
+    }
+
+    .registration-form form {
+        padding: 18px;
+    }
+
+    .form-section:first-child {
+        grid-template-columns: 1fr;
+    }
+
+    .form-section:first-child h2 {
+        grid-column: 1;
+    }
+
+    .form-section:first-child .form-group:nth-of-type(4) {
+        grid-column: 1;
+    }
+
+    .registration-heading h1 {
+        font-size: 28px;
+    }
+
+}
+
+/* SMALL MOBILE RESPONSIVE DESIGN */
+@media screen and (max-width: 600px) {
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .gender-options,
+    .skills-options {
+        gap: 15px;
+    }
+
+    .registration-heading {
+        padding: 30px 15px;
+    }
+
+}
+
+/* Mobile Header Responsive Design */
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    .logo h2 {
+        font-size: 24px;
+    }
+
+}
+
+/* Courses page Heading */
+.courses-heading{
+    background-color: var(--background-color);
+    text-align: center;
+    padding:  50px 20px;
+}
+.courses-heading h1{
+    color: var(--primary-color);
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.courses-heading p{
+    color: var(--muted-color);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.course-card{
+    transition: 0.3s;
+}
+.course-card:hover{
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-medium);
+}
+
+.course-card a{
+    background-color: var(--primary-color);
+    color: var(--white);
+    transition: 0.3s;
+}
+.course-card a:hover{
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+/* Tablet */
+@media screen and (max-width: 992px) {
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* About Us Banner Section */
+.about-banner{
+    background-color:var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 60px 20px;
+    margin-top: 15px;
+}
+.about-banner h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.about-banner h2{
+    color: #f5cb45;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.about-banner p{
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* About Our Institute Section */
+
+.about-institute{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 8%;
+}
+
+/* About Image */
+
+.about-image{
+    flex: 1;
+}
+.about-image img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+/* About Content */
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    color: var(--primary-color);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--muted-color);
+    margin-bottom: 15px;
+}
+
+/* Mission and Vision Section */
+
+.mission-vision {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.mission-vision h2 {
+    color: var(--primary-color);
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.mission-vision-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* Mission Box */
+
+.mission-box {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* Vision Box */
+
+.vision-box {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* Box Headings */
+
+.mission-box h3,
+.vision-box h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* Box Paragraphs */
+
+.mission-box p,
+.vision-box p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Why Choose Us Section */
+
+.why-choose-us {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.why-choose-us h2 {
+    color: var(--primary-color);
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.choose-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Choose Us Cards */
+
+.choose-box {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-light);
+    transition: 0.3s;
+}
+
+.choose-box h3 {
+    color: var(--primary-color);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.choose-box p {
+    color: var(--muted-color);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Hover Effect */
+
+.choose-box:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-5px);
+}
+
+/* Call to Action Section */
+
+.about-cta {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.about-cta h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about-cta p {
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+/* Register Button */
+
+.cta-btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background-color: var(--white);
+    color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+/* Responsive About Us Page */
+
+@media screen and (max-width: 768px) {
+
+    /* About Institute */
+
+    .about-institute {
+        flex-direction: column;
+        padding: 40px 5%;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    /* Mission and Vision */
+
+    .mission-vision {
+        padding: 40px 5%;
+    }
+
+    .mission-vision-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Why Choose Us */
+
+    .why-choose-us {
+        padding: 40px 5%;
+    }
+
+    .choose-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* About Banner */
+
+    .about-banner h1 {
+        font-size: 32px;
+    }
+
+    .about-banner h2 {
+        font-size: 22px;
+    }
+
+    /* Call to Action */
+
+    .about-cta h2 {
+        font-size: 25px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .about-image img {
+        height: 220px;
+    }
+
+    .about-content h2,
+    .mission-vision h2,
+    .why-choose-us h2 {
+        font-size: 25px;
+    }
+
+    .mission-box,
+    .vision-box,
+    .choose-box {
+        padding: 20px;
+    }
+
+}
+
+/* CONTACT PAGE */
+
+/* Contact Banner */
+.contact-banner {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact-banner h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.contact-banner h2 {
+    color: var(--accent-color);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.contact-banner p {
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Contact Information */
+.contact-info {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.contact-info h2 {
+    color: var(--primary-color);
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.contact-info-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-box {
+    background-color: var(--white);
+    padding: 30px 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    box-shadow: var(--shadow-light);
+    transition: 0.3s;
+}
+
+.contact-box:hover {
+    background-color: var(--accent-color);
+    transform: translateY(-5px);
+}
+
+.contact-box h3 {
+    color: var(--primary-color);
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.contact-box p {
+    color: var(--muted-color);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Contact Form Section */
+.contact-form-section {
+    background-color: var(--background-color);
+    padding: 60px 8%;
+}
+
+.contact-form-container {
+    max-width: 750px;
+    margin: auto;
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: var(--shadow-medium);
+}
+
+.contact-form-container h2 {
+    color: var(--primary-color);
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Form Labels */
+.contact-form label {
+    display: block;
+    color: var(--primary-color);
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Form Inputs */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* Input Focus */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--primary-color);
+}
+
+/* Textarea */
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* Form Buttons */
+.contact-form button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+/* Send Message Button */
+.contact-form button[type="submit"] {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.contact-form button[type="submit"]:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+/* Reset Button */
+.contact-form button[type="reset"] {
+    background-color: var(--border-color);
+    color: #333;
+}
+
+.contact-form button[type="reset"]:hover {
+    background-color: #bbb;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Tablet */
+@media screen and (max-width: 768px) {
+
+    .contact-banner h1 {
+        font-size: 32px;
+    }
+
+    .contact-banner h2 {
+        font-size: 22px;
+    }
+
+    .contact-info {
+        padding: 40px 5%;
+    }
+
+    .contact-info-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-form-section {
+        padding: 40px 5%;
+    }
+
+    .contact-form-container {
+        padding: 30px;
+    }
+}
+
+/* Mobile */
+@media screen and (max-width: 480px) {
+
+    .contact-banner h1 {
+        font-size: 28px;
+    }
+
+    .contact-banner h2 {
+        font-size: 20px;
+    }
+
+    .contact-info h2,
+    .contact-form-container h2 {
+        font-size: 25px;
+    }
+
+    .contact-info-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-box {
+        padding: 25px 20px;
+    }
+
+    .contact-form-container {
+        padding: 20px;
+    }
+
+    .contact-form button {
+        margin-bottom: 10px;
+    }
+}
